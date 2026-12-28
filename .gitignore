@@ -1,0 +1,19 @@
+# Raw data stays off GitHub (Kaggle competition rules)
+Raw_Data/
+data/
+*.csv
+*.parquet
+*.zip
+
+# Power BI files keep a copy of the data inside them
+*.pbix
+*.pbit
+
+# Mac, Office and Python clutter
+.DS_Store
+~$*
+__pycache__/
+.ipynb_checkpoints/
+
+# Secrets
+.env
